@@ -1,0 +1,25 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend dependencies and generated output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Python environments, bytecode, and test caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local application data
+/backend/storage/
+/backend/researchlens.db
+
+# Logs and OS/editor files
+*.log
+.DS_Store
+Thumbs.db
