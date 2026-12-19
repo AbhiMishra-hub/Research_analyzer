@@ -152,10 +152,4 @@ cd backend
 pytest -q
 ```
 
-## Troubleshooting
 
-- **Ollama unavailable:** Start Ollama and verify `http://localhost:11434/api/tags`.
-- **Docling extraction fails:** Reinstall Docling dependencies and ensure the PDF contains readable text.
-- **Rate limited by Semantic Scholar:** Add `SEMANTIC_SCHOLAR_API_KEY` or retry later.
-- **CORS errors:** Set `FRONTEND_ORIGIN` to the exact frontend URL.
-- **Corrupted or scanned PDFs:** Use a valid text-based PDF; OCR support is not included.
