@@ -1,0 +1,16 @@
+fastapi>=0.115
+uvicorn[standard]>=0.34
+python-multipart>=0.0.20
+pydantic-settings>=2.7
+sqlalchemy>=2.0
+requests>=2.32
+httpx>=0.28
+numpy>=1.26
+faiss-cpu>=1.9
+langchain>=0.3
+langchain-community>=0.3
+langchain-core>=0.3
+langchain-ollama>=0.2
+langchain-docling>=1.0
+docling-slim[format-pdf-docling]>=2.15
+pytest>=8.3
